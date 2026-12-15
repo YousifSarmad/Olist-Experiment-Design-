@@ -82,4 +82,4 @@ Data: the [Olist Brazilian E-Commerce dataset](https://www.kaggle.com/datasets/o
 
 ---
 
-Part of my MMAI coursework at the Schulich School of Business. **Yousif Sarmad** · [LinkedIn](https://www.linkedin.com/in/yousif-sarmad-16794692) · [GitHub](https://github.com/YousifSarmad)
+Part of my MMAI coursework at the Schulich School of Business. **Yousif Sarmad** · [LinkedIn](https://www.linkedin.com/in/yousif-sarmad) · [GitHub](https://github.com/YousifSarmad)
